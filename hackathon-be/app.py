@@ -4,7 +4,7 @@ from flask import Flask, request, jsonify # Para endpoints
 from flask_sqlalchemy import SQLAlchemy  # Para rutas
 from flask_jwt_extended import  JWTManager, create_access_token, jwt_required, get_jwt_identity
 from flask_migrate import Migrate
-from admin_bp import admin_bp                       # Acá importamos rutas admin
+from admin_bp import admin_bp                      # Acá importamos rutas admin
 from public_bp import public_bp                     # Acá importamos rutas public
 from database import db                             # Acá importamos la base de datos inicializada
 
